@@ -1,0 +1,41 @@
+division,account,budget,actual,variance,variance_pct,material,account_name
+Digital,6100,3024000.0,2923007.31,-100992.69,-0.03,False,Salaries & Wages
+Digital,6150,684000.0,673452.52,-10547.48,-0.02,False,Benefits
+Digital,6200,432000.0,424551.42,-7448.58,-0.02,False,Contract Labor
+Digital,6300,540000.0,540794.2,794.2,0.0,False,Materials & Supplies
+Digital,6400,129600.0,138596.91,8996.91,0.07,False,Travel
+Digital,6500,288000.0,350545.65,62545.65,0.22,True,Software & Licenses
+Digital,6600,396000.0,413447.79,17447.79,0.04,False,Marketing
+Digital,6700,216000.0,215758.26,-241.74,-0.0,False,Professional Fees
+Digital,7100,239142.84,240801.68,1658.84,0.01,False,Rent & Facilities
+Digital,7200,374400.0,374076.97,-323.03,-0.0,False,IT Infrastructure
+Insurance Services,6100,4536000.0,4429356.14,-106643.86,-0.02,False,Salaries & Wages
+Insurance Services,6150,1026000.0,1023671.85,-2328.15,-0.0,False,Benefits
+Insurance Services,6200,648000.0,670693.82,22693.82,0.04,False,Contract Labor
+Insurance Services,6300,810000.0,820055.65,10055.65,0.01,False,Materials & Supplies
+Insurance Services,6400,194400.0,248178.93,53778.93,0.28,True,Travel
+Insurance Services,6500,432000.0,421106.04,-10893.96,-0.03,False,Software & Licenses
+Insurance Services,6600,594000.0,600648.54,6648.54,0.01,False,Marketing
+Insurance Services,6700,324000.0,325511.34,1511.34,0.0,False,Professional Fees
+Insurance Services,7100,478285.68,481603.35,3317.67,0.01,False,Rent & Facilities
+Insurance Services,7200,547200.0,546727.89,-472.11,-0.0,False,IT Infrastructure
+Optical Labs,6100,5544000.0,5576871.77,32871.77,0.01,False,Salaries & Wages
+Optical Labs,6150,1254000.0,1252519.09,-1480.91,-0.0,False,Benefits
+Optical Labs,6200,792000.0,641758.22,-150241.78,-0.19,True,Contract Labor
+Optical Labs,6300,990000.0,1010305.71,20305.71,0.02,False,Materials & Supplies
+Optical Labs,6400,237600.0,244092.35,6492.35,0.03,False,Travel
+Optical Labs,6500,528000.0,536738.99,8738.99,0.02,False,Software & Licenses
+Optical Labs,6600,726000.0,710163.33,-15836.67,-0.02,False,Marketing
+Optical Labs,6700,396000.0,397921.26,1921.26,0.0,False,Professional Fees
+Optical Labs,7100,1620857.16,1632100.23,11243.07,0.01,False,Rent & Facilities
+Optical Labs,7200,748800.0,748153.98,-646.02,-0.0,False,IT Infrastructure
+Retail,6100,7056000.0,6978572.17,-77427.83,-0.01,False,Salaries & Wages
+Retail,6150,1596000.0,1575001.58,-20998.42,-0.01,False,Benefits
+Retail,6200,1008000.0,1011990.54,3990.54,0.0,False,Contract Labor
+Retail,6300,1260000.0,1255591.9,-4408.1,-0.0,False,Materials & Supplies
+Retail,6400,302400.0,318266.35,15866.35,0.05,False,Travel
+Retail,6500,672000.0,662190.98,-9809.02,-0.01,False,Software & Licenses
+Retail,6600,924000.0,1038998.8,114998.8,0.12,True,Marketing
+Retail,6700,504000.0,528600.9,24600.9,0.05,False,Professional Fees
+Retail,7100,1381714.32,1391298.54,9584.22,0.01,False,Rent & Facilities
+Retail,7200,1209600.0,1208556.41,-1043.59,-0.0,False,IT Infrastructure

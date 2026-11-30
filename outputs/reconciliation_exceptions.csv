@@ -1,0 +1,121 @@
+doc_id,source,period,division,gl_division,account,amount,gl_amount,gl_count,issue
+AP-000036,ap,2026-01,Retail,,6400,6416.67,,,not posted to GL
+AP-000051,ap,2026-01,Retail,Retail,6600,8758.62,87586.2,1.0,amount keying error
+AP-000052,ap,2026-01,Retail,,6600,5120.4,,,not posted to GL
+AP-000053,ap,2026-01,Retail,Retail,6600,6283.99,6283.99,2.0,duplicate posting
+AP-000081,ap,2026-01,Optical Labs,Optical Labs,6200,665.15,6651.5,1.0,amount keying error
+AP-000131,ap,2026-01,Optical Labs,Optical Labs,6700,2330.05,2330.05,2.0,duplicate posting
+AP-000172,ap,2026-01,Insurance Services,Insurance Services,6400,2993.41,29934.1,1.0,amount keying error
+AP-000183,ap,2026-01,Insurance Services,Digital,6500,6929.65,6929.65,1.0,wrong division
+AP-000237,ap,2026-01,Digital,Digital,6400,1228.85,1228.85,2.0,duplicate posting
+AP-000291,ap,2026-02,Retail,Retail,6200,15950.43,15950.43,2.0,duplicate posting
+AP-000304,ap,2026-02,Retail,Digital,6300,2106.51,2106.51,1.0,wrong division
+AP-000316,ap,2026-02,Retail,Insurance Services,6500,1946.82,1946.82,1.0,wrong division
+AP-000335,ap,2026-02,Retail,Retail,6600,1663.37,16633.7,1.0,amount keying error
+AP-000372,ap,2026-02,Optical Labs,Retail,6300,4464.84,4464.84,1.0,wrong division
+AP-000373,ap,2026-02,Optical Labs,Optical Labs,6300,120.76,120.76,2.0,duplicate posting
+AP-000404,ap,2026-02,Optical Labs,Retail,6700,2042.04,2042.04,1.0,wrong division
+AP-000456,ap,2026-02,Insurance Services,,6500,3470.61,,,not posted to GL
+AP-000491,ap,2026-02,Digital,Optical Labs,6200,2608.18,2608.18,1.0,wrong division
+AP-000505,ap,2026-02,Digital,Insurance Services,6300,1229.69,1229.69,1.0,wrong division
+AP-000517,ap,2026-02,Digital,Retail,6400,791.03,791.03,1.0,wrong division
+AP-000572,ap,2026-03,Retail,Insurance Services,6200,4614.33,4614.33,1.0,wrong division
+AP-000590,ap,2026-03,Retail,Optical Labs,6400,1382.6,1382.6,1.0,wrong division
+AP-000593,ap,2026-03,Retail,Retail,6500,3750.82,3750.82,2.0,duplicate posting
+AP-000606,ap,2026-03,Retail,Optical Labs,6600,3231.29,3231.29,1.0,wrong division
+AP-000615,ap,2026-03,Retail,Optical Labs,6700,4123.91,4123.91,1.0,wrong division
+AP-000633,ap,2026-03,Optical Labs,Digital,6200,12890.16,12890.16,1.0,wrong division
+AP-000657,ap,2026-03,Optical Labs,Optical Labs,6400,2.12,2.12,2.0,duplicate posting
+AP-000659,ap,2026-03,Optical Labs,Optical Labs,6400,348.41,3484.1,1.0,amount keying error
+AP-000704,ap,2026-03,Insurance Services,Digital,6200,3671.19,3671.19,1.0,wrong division
+AP-000724,ap,2026-03,Insurance Services,,6400,1640.53,,,not posted to GL
+AP-000783,ap,2026-03,Digital,Digital,6300,17898.41,178984.1,1.0,amount keying error
+AP-000795,ap,2026-03,Digital,Digital,6400,4.16,4.16,2.0,duplicate posting
+AP-000796,ap,2026-03,Digital,Insurance Services,6400,1582.14,1582.14,1.0,wrong division
+AP-000818,ap,2026-03,Digital,Optical Labs,6700,929.63,929.63,1.0,wrong division
+AP-000847,ap,2026-04,Retail,Insurance Services,6200,12278.54,12278.54,1.0,wrong division
+AP-000849,ap,2026-04,Retail,,6200,4281.04,,,not posted to GL
+AP-000863,ap,2026-04,Retail,Retail,6400,5624.63,5624.63,2.0,duplicate posting
+AP-000941,ap,2026-04,Optical Labs,Digital,6500,7416.78,7416.78,1.0,wrong division
+AP-000955,ap,2026-04,Optical Labs,Insurance Services,6600,12896.13,12896.13,1.0,wrong division
+AP-001029,ap,2026-04,Insurance Services,Optical Labs,6700,2149.57,2149.57,1.0,wrong division
+AP-001079,ap,2026-04,Digital,Optical Labs,6500,1443.95,1443.95,1.0,wrong division
+AP-001141,ap,2026-05,Retail,Digital,6400,2233.92,2233.92,1.0,wrong division
+AP-001163,ap,2026-05,Retail,Optical Labs,6600,3522.98,3522.98,1.0,wrong division
+AP-001169,ap,2026-05,Retail,Optical Labs,6700,5047.69,5047.69,1.0,wrong division
+AP-001171,ap,2026-05,Retail,Insurance Services,6700,1050.29,1050.29,1.0,wrong division
+AP-001188,ap,2026-05,Optical Labs,,6200,1322.21,,,not posted to GL
+AP-001189,ap,2026-05,Optical Labs,Retail,6200,2697.4,2697.4,1.0,wrong division
+AP-001243,ap,2026-05,Optical Labs,Retail,6700,10821.19,10821.19,1.0,wrong division
+AP-001411,ap,2026-06,Retail,,6300,15044.44,,,not posted to GL
+AP-001418,ap,2026-06,Retail,Optical Labs,6400,5928.5,5928.5,1.0,wrong division
+AP-001419,ap,2026-06,Retail,Digital,6400,3066.12,3066.12,1.0,wrong division
+AP-001423,ap,2026-06,Retail,Optical Labs,6400,59.43,59.43,1.0,wrong division
+AP-001467,ap,2026-06,Optical Labs,Digital,6200,15300.25,15300.25,1.0,wrong division
+AP-001489,ap,2026-06,Optical Labs,,6400,5170.82,,,not posted to GL
+AP-001492,ap,2026-06,Optical Labs,Insurance Services,6500,2941.39,2941.39,1.0,wrong division
+AP-001503,ap,2026-06,Optical Labs,Retail,6600,11624.09,11624.09,1.0,wrong division
+AP-001506,ap,2026-06,Optical Labs,Insurance Services,6600,3396.8,3396.8,1.0,wrong division
+AP-001554,ap,2026-06,Insurance Services,Optical Labs,6400,1284.07,1284.07,1.0,wrong division
+AP-001558,ap,2026-06,Insurance Services,Retail,6400,852.75,852.75,1.0,wrong division
+AP-001561,ap,2026-06,Insurance Services,Insurance Services,6500,164.95,164.95,2.0,duplicate posting
+AP-001583,ap,2026-06,Insurance Services,Retail,6700,211.77,211.77,1.0,wrong division
+AP-001601,ap,2026-06,Digital,Optical Labs,6200,243.01,243.01,1.0,wrong division
+AP-001616,ap,2026-06,Digital,Insurance Services,6300,4722.94,4722.94,1.0,wrong division
+AP-001620,ap,2026-06,Digital,Retail,6400,2941.17,2941.17,1.0,wrong division
+AP-001676,ap,2026-07,Retail,Optical Labs,6200,12718.89,12718.89,1.0,wrong division
+AP-001719,ap,2026-07,Retail,Retail,6600,3129.42,3129.42,2.0,duplicate posting
+AP-001721,ap,2026-07,Retail,,6700,1812.41,,,not posted to GL
+AP-001752,ap,2026-07,Optical Labs,Optical Labs,6300,7204.47,7204.47,2.0,duplicate posting
+AP-001757,ap,2026-07,Optical Labs,,6300,2482.08,,,not posted to GL
+AP-001768,ap,2026-07,Optical Labs,Optical Labs,6400,1099.49,1099.49,2.0,duplicate posting
+AP-001813,ap,2026-07,Insurance Services,Optical Labs,6200,2774.45,2774.45,1.0,wrong division
+AP-001834,ap,2026-07,Insurance Services,Insurance Services,6400,1136.42,11364.2,1.0,amount keying error
+AP-001850,ap,2026-07,Insurance Services,,6600,15826.46,,,not posted to GL
+AP-001865,ap,2026-07,Insurance Services,,6700,12618.39,,,not posted to GL
+AP-001880,ap,2026-07,Digital,Optical Labs,6200,3180.43,3180.43,1.0,wrong division
+AP-001888,ap,2026-07,Digital,Digital,6300,2734.46,2734.46,2.0,duplicate posting
+AP-001917,ap,2026-07,Digital,,6600,2834.08,,,not posted to GL
+AP-001924,ap,2026-07,Digital,Retail,6600,88.08,88.08,1.0,wrong division
+AP-001953,ap,2026-08,Retail,Retail,6200,16177.73,16177.73,2.0,duplicate posting
+AP-001971,ap,2026-08,Retail,Retail,6400,400.36,400.36,2.0,duplicate posting
+AP-002044,ap,2026-08,Optical Labs,Optical Labs,6400,20.07,200.7,1.0,amount keying error
+AP-002050,ap,2026-08,Optical Labs,Optical Labs,6500,914.89,9148.9,1.0,amount keying error
+AP-002051,ap,2026-08,Optical Labs,Optical Labs,6500,4311.76,4311.76,2.0,duplicate posting
+AP-002055,ap,2026-08,Optical Labs,,6500,263.33,,,not posted to GL
+AP-002056,ap,2026-08,Optical Labs,Retail,6600,6146.03,6146.03,1.0,wrong division
+AP-002086,ap,2026-08,Insurance Services,Digital,6200,2837.48,2837.48,1.0,wrong division
+AP-002089,ap,2026-08,Insurance Services,Insurance Services,6200,1622.62,1622.62,2.0,duplicate posting
+AP-002199,ap,2026-08,Digital,Retail,6600,869.95,869.95,1.0,wrong division
+AP-002206,ap,2026-08,Digital,Digital,6700,899.96,899.96,2.0,duplicate posting
+AP-002208,ap,2026-08,Digital,,6700,940.33,,,not posted to GL
+AP-002211,ap,2026-08,Digital,Retail,6700,106.14,106.14,1.0,wrong division
+AP-002229,ap,2026-09,Retail,Insurance Services,6200,7676.55,7676.55,1.0,wrong division
+AP-002238,ap,2026-09,Retail,Retail,6300,2965.4,2965.4,2.0,duplicate posting
+AP-002251,ap,2026-09,Retail,Retail,6400,1737.37,1737.37,2.0,duplicate posting
+AP-002307,ap,2026-09,Optical Labs,Insurance Services,6300,21.92,21.92,1.0,wrong division
+AP-002315,ap,2026-09,Optical Labs,Digital,6400,1444.23,1444.23,1.0,wrong division
+AP-002322,ap,2026-09,Optical Labs,Digital,6400,2115.8,2115.8,1.0,wrong division
+AP-002323,ap,2026-09,Optical Labs,Insurance Services,6500,3485.28,3485.28,1.0,wrong division
+AP-002409,ap,2026-09,Insurance Services,Digital,6600,3394.5,3394.5,1.0,wrong division
+AP-002472,ap,2026-09,Digital,Optical Labs,6600,4129.27,4129.27,1.0,wrong division
+AP-002489,ap,2026-09,Corporate,,7100,298390.92,,,not posted to GL
+AP-002577,ap,2026-10,Optical Labs,Optical Labs,6200,1094.95,10949.5,1.0,amount keying error
+AP-002667,ap,2026-10,Insurance Services,,6400,1731.49,,,not posted to GL
+AP-002672,ap,2026-10,Insurance Services,Insurance Services,6500,1281.74,1281.74,2.0,duplicate posting
+AP-002677,ap,2026-10,Insurance Services,,6500,2255.47,,,not posted to GL
+AP-002690,ap,2026-10,Insurance Services,Insurance Services,6700,1134.21,1134.21,2.0,duplicate posting
+AP-002745,ap,2026-10,Digital,Retail,6500,12614.74,12614.74,1.0,wrong division
+AP-002814,ap,2026-11,Retail,Retail,6500,4765.36,4765.36,2.0,duplicate posting
+AP-002821,ap,2026-11,Retail,Optical Labs,6600,11305.66,11305.66,1.0,wrong division
+AP-002856,ap,2026-11,Optical Labs,Retail,6200,298.11,298.11,1.0,wrong division
+AP-002884,ap,2026-11,Optical Labs,Optical Labs,6500,3404.07,34040.7,1.0,amount keying error
+AP-002896,ap,2026-11,Optical Labs,,6600,355.32,,,not posted to GL
+AP-002937,ap,2026-11,Insurance Services,Insurance Services,6400,3793.21,37932.1,1.0,amount keying error
+AP-002948,ap,2026-11,Insurance Services,Insurance Services,6500,6715.52,67155.2,1.0,amount keying error
+AP-002989,ap,2026-11,Digital,,6200,1926.27,,,not posted to GL
+AP-003214,ap,2026-12,Insurance Services,Insurance Services,6400,2233.52,22335.2,1.0,amount keying error
+AP-003251,ap,2026-12,Insurance Services,Insurance Services,6700,1845.2,18452.0,1.0,amount keying error
+AP-003288,ap,2026-12,Digital,Digital,6400,2043.67,2043.67,2.0,duplicate posting
+AP-003300,ap,2026-12,Digital,Insurance Services,6600,3447.1,3447.1,1.0,wrong division
+AP-003315,ap,2026-12,Digital,Insurance Services,6700,1024.4,1024.4,1.0,wrong division

@@ -1,0 +1,68 @@
+{
+  "source_docs": 3360,
+  "gl_lines": 3365,
+  "gl_total_before": 44766711.8,
+  "source_total": 44582279.31,
+  "gross_misstatement": 184432.49,
+  "exceptions_by_type": {
+    "wrong division": 60,
+    "duplicate posting": 25,
+    "not posted to GL": 20,
+    "amount keying error": 15
+  },
+  "injected": 120,
+  "caught": 120,
+  "false_positives": 0,
+  "account_months_out_of_balance": 38,
+  "account_months_total": 144,
+  "wrong_division_dollars": 248353.75,
+  "ic_eliminated_gross": 1428000.0,
+  "ic_consolidated_net": 0.0,
+  "consolidated_expense": 44582279.36,
+  "shared_allocated": 6623319.05,
+  "budget_total": 44664000.0,
+  "actual_total": 44582279.36,
+  "total_variance_pct": -0.18,
+  "material_lines": 4,
+  "lines": 40,
+  "top_variances": [
+    {
+      "division": "Retail",
+      "account_name": "Marketing",
+      "budget": 924000.0,
+      "actual": 1038998.8,
+      "variance": 114998.8,
+      "variance_pct": 0.124
+    },
+    {
+      "division": "Digital",
+      "account_name": "Software & Licenses",
+      "budget": 288000.0,
+      "actual": 350545.65,
+      "variance": 62545.65,
+      "variance_pct": 0.217
+    },
+    {
+      "division": "Insurance Services",
+      "account_name": "Travel",
+      "budget": 194400.0,
+      "actual": 248178.93,
+      "variance": 53778.93,
+      "variance_pct": 0.277
+    },
+    {
+      "division": "Optical Labs",
+      "account_name": "Contract Labor",
+      "budget": 792000.0,
+      "actual": 641758.22,
+      "variance": -150241.78,
+      "variance_pct": -0.19
+    }
+  ],
+  "division_variance_pct": {
+    "Digital": -0.44,
+    "Insurance Services": -0.23,
+    "Optical Labs": -0.67,
+    "Retail": 0.35
+  }
+}
